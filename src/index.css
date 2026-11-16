@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --orva-espresso: #2B1712;
+  --orva-chocolate: #4A261E;
+  --orva-mocha: #783F2B;
+  --orva-cinnamon: #A66A4E;
+  --orva-caramel: #D6A98C;
+  --orva-cream: #F5E9DF;
+}
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #F5E9DF;
+    color: #2B1712;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Subtle luxury film grain overlay */
+.bg-noise {
+  background-image: radial-gradient(rgba(214, 169, 140, 0.08) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.bg-editorial-grid-dark {
+  background-size: 64px 64px;
+  background-image: 
+    linear-gradient(to right, rgba(214, 169, 140, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(214, 169, 140, 0.06) 1px, transparent 1px);
+}
+
+.bg-editorial-grid-light {
+  background-size: 64px 64px;
+  background-image: 
+    linear-gradient(to right, rgba(74, 38, 30, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(74, 38, 30, 0.06) 1px, transparent 1px);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2B1712;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #783F2B;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A66A4E;
+}
